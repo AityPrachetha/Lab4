@@ -1,1 +1,1 @@
-This is my first Git repository.
+Welcome to the feature A branch.
